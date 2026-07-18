@@ -1,0 +1,10 @@
+[project]
+name = "wireless-adb-scrcpy-gui"
+version = "1.0.0"
+description = "USB bootstrapper and wireless ADB launcher for scrcpy"
+requires-python = ">=3.10"
+dependencies = ["PySide6>=6.5,<7"]
+
+[project.gui-scripts]
+wireless-adb-scrcpy = "main:main"
+
